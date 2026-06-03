@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Nasil - Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1000px;
+    margin:auto;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+    color:#cbd5e1;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(8px);
+    border-radius:15px;
+    padding:25px;
+    margin:20px 0;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+h2{
+    margin-bottom:15px;
+    color:#38bdf8;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.skill{
+    display:inline-block;
+    background:#38bdf8;
+    color:#0f172a;
+    padding:8px 15px;
+    border-radius:20px;
+    margin:5px;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    color:#cbd5e1;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    color:#0f172a;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Mohamed Nasil</h1>
+    <p>Electrical & Electronics Engineering Student</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            Hello! My name is <strong>Mohamed Nasil</strong>. I am 19 years old and
+            come from BP Angadi, Kerala. I completed my +2 in Bio Science from
+            GVHSS Ezhur and am currently studying Electrical and Electronics
+            Engineering at SSM Polytechnic College, Tirur.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Education</h2>
+        <ul>
+            <li>+2 Bio Science - GVHSS Ezhur</li>
+            <li>Diploma in Electrical & Electronics Engineering (EEE)</li>
+            <li>SSM Polytechnic College, Tirur</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <span class="skill">Drawing</span>
+        <span class="skill">Electrical Wiring</span>
+    </div>
+
+    <div class="card">
+        <h2>Hobbies</h2>
+        <ul>
+            <li>Playing</li>
+            <li>Drawing</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Career Goal</h2>
+        <p>
+            My ambition is to become a successful Electrical Engineer and
+            contribute to innovative engineering projects.
+        </p>
+
+        <button onclick="showMessage()">Say Hello</button>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Mohamed Nasil | Personal Portfolio
+</footer>
+
+<script>
+function showMessage() {
+    alert("Hello! I'm Mohamed Nasil, an Electrical & Electronics Engineering student.");
+}
+</script>
+
+</body>
+</html>
